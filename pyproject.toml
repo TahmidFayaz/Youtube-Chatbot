@@ -1,0 +1,22 @@
+[project]
+name = "yt-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "google-generativeai>=0.8.6",
+    "huggingface-hub>=1.6.0",
+    "ipykernel>=7.2.0",
+    "ipynb>=0.5.1",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.17",
+    "langchain-google-genai>=4.2.1",
+    "langchain-huggingface>=1.2.1",
+    "langchain-openai>=1.1.10",
+    "python-dotenv>=1.2.2",
+    "tiktoken>=0.12.0",
+    "youtube-transcript-api>=1.2.4",
+]
